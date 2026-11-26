@@ -1,63 +1,71 @@
 # Rigel Chuliá Ortega
 
-**IA aplicada y datos · Entrega de proyectos técnicos de principio a fin**
+**AI Engineer · Gestor de proyectos técnicos**
 
-Ingeniero de telecomunicaciones. Diecinueve años dirigiendo proyectos técnicos  y su alcance,
-plazos, economía, equipo y cliente y los tres últimos, en Accenture, construyendo y
-manteniendo soluciones de datos e inteligencia artificial en entorno corporativo:
-un modelo predictivo en producción en Vertex AI, una integración propia entre BigQuery
-y modelos de lenguaje, y cuadros de mando sobre los que se tomaban decisiones.
+Ingeniero Técnico de Telecomunicación. Trece años dirigiendo proyectos y analizando procesos: diez en
+ingeniería de telecomunicaciones (Arca Ingenieros y Consultoría) y más de tres en Accenture, en inteligencia
+artificial aplicada con sistemas en producción: integración de BigQuery con modelos de
+lenguaje (Azure OpenAI y Gemini, a través de sus APIs), mantenimiento de un modelo de previsión en Vertex AI
+y cuadros de mando sobre los que se tomaban decisiones.
 
-Ahora finalizo el Máster Universitario en Inteligencia Artificial (VIU), con un TFM
-experimental en visión por computador, y construyo en abierto los proyectos que hay
-aquí abajo.
+Si un proceso se repite, acabo haciendo una herramienta para él. Casi todo lo que he construido por mi
+cuenta es software para procesos con normativa y con alguien que tiene que verificar el resultado.
 
-📍 Zaragoza · Abierto a oportunidades como **AI Delivery Lead**, **AI Engineer** o
-**Data / AI Consultant**, en remoto o híbrido.
+📍 Zaragoza · Abierto a puestos de **AI Engineer**, **Responsable / AI Delivery Lead** o **Data & AI
+Consultant**, en remoto o híbrido.
 
 ---
 
 ## Proyectos
 
-### ✨ [Análisis astrométrico del catálogo HYG v4.2](https://github.com/USUARIO/hyg-star-catalog-analysis)
+### 📦 [Trastero AR](https://github.com/RigelChuliaO/trasteroar-privacidad) · publicada en [Google Play](https://play.google.com/store/apps/details?id=com.wezen.trasteroar)
+App Android para inventariar cajas de mudanza o trastero y encontrarlas con la cámara. Diseño, desarrollo y
+publicación propios.
+
+- **Detector de marcadores propio** en C#, en un hilo aparte: lee etiquetas de 60 mm a 5 m, donde el
+  seguimiento de imágenes de ARCore dejaba de reconocerlas a unos 60 cm.
+- Funciona sin conexión (SQLite), copias de seguridad que se restauran solas si fallan, y PDF de etiquetas a
+  tamaño físico exacto.
+- **Modelo de negocio definido por mí:** plan gratuito y dos ampliaciones de pago único con Google Play Billing.
+- Sin cuentas, sin anuncios y sin analítica; solo informes de fallos técnicos, que el usuario puede desactivar.
+
+`Unity 6` · `C#` · `AR Foundation` · `ARCore` · `SQLite` · `Unity IAP` · `Firebase Crashlytics`
+
+*El código es privado porque la app está a la venta; lo enseño en una entrevista técnica.*
+
+### 📚 [Asistente de normativa técnica](https://github.com/RigelChuliaO/RAG-normainst-zaragoza) · *en desarrollo*
+Responde preguntas sobre el RITE citando el artículo exacto en que se apoya, todo en local. Construido
+primero en Python sin frameworks para entender cada pieza, y **medido**: 42 preguntas de evaluación, métricas
+de recuperación y de respuesta publicadas, y un análisis de dónde falla y por qué.
+
+`Python` · `sentence-transformers` · `Chroma` · `Ollama` · `pytest`
+
+### ⏱️ [TiempoPorMates](https://github.com/RigelChuliaO/TiempoPorMates)
+*Proyecto fin de ciclo DAM — calificación: 9.*
+App Android para que niños y niñas practiquen operaciones matemáticas y ganen tiempo de juego. Se adapta a
+cada niño: los números en los que más falla aparecen más a menudo. Genera problemas de comprensión con Gemini.
+
+`Kotlin` · `Jetpack Compose` · `MVVM` · `SQLite` · `API de Gemini`
+
+### ✨ [Análisis astrométrico del catálogo HYG v4.2](https://github.com/RigelChuliaO/hyg-star-catalog-analysis)
 *Proyecto de máster (VIU) — calificación: sobresaliente.*
-Derivación de cuatro propiedades físicas que el catálogo no contiene —temperatura
-superficial por la relación de Ballesteros, color visual por la ley de Wien, radio estelar
-por Stefan-Boltzmann y conversión de distancias con **validación contra casos de control**:
-el Sol sale con menos de un 0,3 % de error y el ranking de magnitud reproduce el cielo real.
+Deriva temperatura, color, radio y distancia de más de cien mil estrellas a partir de relaciones físicas y
+las **valida contra casos de control** (el Sol sale con menos de un 0,3 % de error), con una sección de
+limitaciones que dice dónde deja de ser fiable el método.
 
-Análisis propios sobre la cohesión física de las constelaciones y sobre el sesgo
-observacional del catálogo, y una sección de limitaciones que delimita dónde el método
-deja de ser fiable y por qué.
-
-`Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn` ·
-
-### 🔧 eng-spec-agent · *en desarrollo*
-Agente que compone la documentación técnica de proyectos de instalaciones a partir de la
-descripción del arquitecto y de un corpus de memorias ya validadas. Detecta datos que
-faltan, comprueba la normativa aplicable y redacta solo a partir de texto con trazabilidad.
-
-Principio de diseño: **el modelo no calcula ni inventa normativa**. Las reglas de
-aplicabilidad son código con tests; el texto sale de memorias reales; nada se afirma sin cita.
-
-`Python` · `LangGraph` · `RAG` · `embeddings` · `Chroma` · `Pydantic` · `FastAPI` · `pytest` · `GitHub Actions`
-
-### 👁️ Face-PAD — Detección de ataques de presentación facial
-*Trabajo Fin de Máster (VIU, 2026). Defensa en septiembre de 2026.*
-Clasificación *live* vs *spoof* sobre CelebA-Spoof. CNN diseñada desde cero en PyTorch y
-rediseñada después contra el sobreajuste detectado en las curvas de validación: BatchNorm,
-dropout espacial y *global average pooling*. Particiones con semilla fija, bucle de
-entrenamiento propio con *early stopping* implementado a mano y demostrador en Gradio.
-
-`PyTorch` · `torchvision` · `Hugging Face Datasets` · `Gradio` · `CUDA`
+`Python` · `Pandas` · `NumPy` · `Matplotlib` · `Seaborn`
 
 ### Otros
-
-- **Aprendizaje por refuerzo profundo (Atari)** — DQN, Double DQN y Dueling DQN sobre
-  Space Invaders, 800.000 pasos de entrenamiento y evaluación sobre 100 episodios con
-  semillas fijas. Proyecto de máster en equipo.
-- **Aplicación educativa de matemáticas con IA generativa** — App Android con generación
-  dinámica de problemas mediante la API de Gemini. Proyecto Fin de Ciclo DAM, calificación 10.
+- **Trabajo Fin de Máster: detección de ataques de presentación facial** (*live* vs *spoof*, CelebA-Spoof).
+  CNN diseñada en PyTorch y rediseñada contra el sobreajuste. Calificación: 8,5.
+- **Aprendizaje por refuerzo profundo (Atari)** — DQN, Double DQN y Dueling DQN sobre Space Invaders.
+  Proyecto de máster en equipo.
+- **Cálculo de cargas térmicas** (2025) — app en Kotlin que aplica el procedimiento del RITE para dimensionar
+  la calefacción de una vivienda.
+- **Milla Aérea** — registro y certificación de horas de vuelo: app Android, API REST propia en PHP y MySQL,
+  con geovallado como control antifraude. Estuvo en uso en una escuela de vuelo hasta su cierre, hacia 2021.
+- **Herramientas de cálculo en ingeniería** — estabilidad de torres de telecomunicaciones y dimensionado de
+  acometidas de baja tensión, en Excel, VBA y Python, utilizadas en proyectos entregados a cliente.
 
 ---
 
@@ -67,40 +75,38 @@ Las separo por dónde las he usado, porque no es lo mismo:
 
 | | |
 |---|---|
-| **En entorno profesional** | Python · SQL · BigQuery · Vertex AI · Azure OpenAI Service · ETL/ELT · Looker Studio · Power BI (DAX) · Power Platform · Git |
-| **En proyectos y formación** | PyTorch · torchvision · Hugging Face Datasets · Gymnasium · Gradio · Pandas · NumPy · Matplotlib · Seaborn · LangChain · Kotlin y Jetpack Compose · Java · Firebase · API de Gemini |
+| **En entorno profesional** | Python · SQL · BigQuery · Vertex AI · APIs de Azure OpenAI y Gemini · APIs REST · ETL/ELT · Looker Studio · Power BI · Power Platform · Git |
+| **En proyectos y formación** | PyTorch · Pandas · NumPy · scikit-learn · Gradio · sentence-transformers · Chroma · Ollama · Kotlin · Jetpack Compose · Unity · C# · AR Foundation · SQLite |
 
 ---
 
 ## Formación
 
-- **Máster Universitario en Inteligencia Artificial** — [VIU](https://www.universidadviu.com/es/master-inteligencia-artificial), 2025–2026
+- **Máster Universitario en Inteligencia Artificial** — Universidad Internacional de Valencia (VIU), 2025–2026 · TFM: 8,5
 - **Técnico Superior en Desarrollo de Aplicaciones Multiplataforma (DAM)** — ILERNA, 2026 · nota final 8,8
-- **Ingeniero Técnico de Telecomunicaciones** — Universidad de Zaragoza, 2008
+- **Ingeniero Técnico de Telecomunicación**, especialidad Sistemas Electrónicos — Universidad de Zaragoza, 2008
 - **Técnico Superior en Prevención de Riesgos Laborales** — IMF, 2009
-
-Actualmente preparando la certificación **Google Cloud Professional Machine Learning Engineer**.
 
 ---
 
 ## Contacto
 
-📫 [rigelchulia@gmail.com](mailto:rigelchulia@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/rigel-chuliá-ortega)
+📫 [rigelchulia@gmail.com](mailto:rigelchulia@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/rigel-chulia-ortega/)
 
 <details>
 <summary><b>In English</b></summary>
 
-Telecommunications engineer based in Zaragoza, Spain. Nineteen years leading technical
-projects end to end scope, schedule, budget, team and client and, for the last three
-at Accenture, building and running data and AI solutions in a corporate environment:
-a predictive model in production on Vertex AI, an in-house BigQuery-to-LLM integration
-processing up to 10,000 customer surveys per night, and the dashboards behind operational
-decisions.
+Technical telecommunications engineer based in Zaragoza, Spain. Thirteen years leading projects and analysing
+processes: ten in telecom engineering and over three at Accenture, on applied AI with systems in
+production — BigQuery integrated with language models (Azure OpenAI and Gemini, through their APIs), upkeep of
+a forecasting model on Vertex AI, and the dashboards behind operational decisions.
 
-Currently completing an MSc in Artificial Intelligence (VIU) with an experimental thesis
-on face presentation attack detection, and building open-source projects in applied AI.
+On my own I build tools for processes that come with regulations and someone who has to verify the result:
+**Trastero AR**, an Android AR app published on Google Play with a custom marker detector; a local assistant
+that answers questions on Spanish building regulations citing the exact article, with published evaluation
+metrics; and earlier, a flight-hours certification app with its own REST API.
 
-Open to **AI Delivery Lead**, **AI Engineer** and **Data / AI Consultant** roles,
-remote or hybrid.
+MSc in Artificial Intelligence (VIU, 2026). Open to **AI Engineer**, **AI Delivery Lead** and **Data & AI
+Consultant** roles, remote or hybrid.
 
 </details>
