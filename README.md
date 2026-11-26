@@ -33,10 +33,17 @@ publicación propios.
 
 *El código es privado porque la app está a la venta; lo enseño en una entrevista técnica.*
 
-### 📚 [Asistente de normativa técnica](https://github.com/RigelChuliaO/RAG-normainst-zaragoza) · *en desarrollo*
-Responde preguntas sobre el RITE citando el artículo exacto en que se apoya, todo en local. Construido
-primero en Python sin frameworks para entender cada pieza, y **medido**: 42 preguntas de evaluación, métricas
-de recuperación y de respuesta publicadas, y un análisis de dónde falla y por qué.
+### 📚 [Asistente de normativa técnica (RAG)](https://github.com/RigelChuliaO/RAG-normainst-zaragoza) · *en desarrollo*
+Proyecto de aprendizaje: un RAG (generación aumentada por recuperación) que construyo para entender sus
+conceptos de principio a fin: troceado de documentos, embeddings, búsqueda vectorial, generación con citas y
+evaluación. Responde preguntas sobre el RITE citando el artículo exacto en que se apoya, todo en local.
+
+Lo hice primero en Python sin frameworks, para ver qué hace cada pieza, y el siguiente paso es rehacerlo con
+LangChain y compararlo con las mismas métricas. Está **medido**: 42 preguntas de evaluación, resultados
+publicados y un análisis de dónde falla y por qué.
+
+🎬 **Vídeo explicativo** (resumen generado con NotebookLM a partir de la documentación del proyecto):
+[1 · Anatomía de un RAG](https://youtu.be/34I0Dvcxy8s)
 
 `Python` · `sentence-transformers` · `Chroma` · `Ollama` · `pytest`
 
