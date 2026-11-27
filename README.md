@@ -48,14 +48,14 @@ publicados y un análisis de dónde falla y por qué.
 `Python` · `sentence-transformers` · `Chroma` · `Ollama` · `pytest`
 
 ### ⏱️ [TiempoPorMates](https://github.com/RigelChuliaO/TiempoPorMates)
-*Proyecto fin de ciclo DAM — calificación: 9.*
+*Proyecto fin de ciclo DAM - calificación: 9.*
 App Android para que niños y niñas practiquen operaciones matemáticas y ganen tiempo de juego. Se adapta a
 cada niño: los números en los que más falla aparecen más a menudo. Genera problemas de comprensión con Gemini.
 
 `Kotlin` · `Jetpack Compose` · `MVVM` · `SQLite` · `API de Gemini`
 
 ### ✨ [Análisis astrométrico del catálogo HYG v4.2](https://github.com/RigelChuliaO/hyg-star-catalog-analysis)
-*Proyecto de máster (VIU) — calificación: sobresaliente.*
+*Proyecto de máster (VIU) - calificación: sobresaliente.*
 Deriva temperatura, color, radio y distancia de más de cien mil estrellas a partir de relaciones físicas y
 las **valida contra casos de control** (el Sol sale con menos de un 0,3 % de error), con una sección de
 limitaciones que dice dónde deja de ser fiable el método.
