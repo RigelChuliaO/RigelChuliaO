@@ -31,7 +31,7 @@ publicación propios.
 
 `Unity 6` · `C#` · `AR Foundation` · `ARCore` · `SQLite` · `Unity IAP` · `Firebase Crashlytics`
 
-*El código es privado porque la app está a la venta*
+*El código es privado porque la app está a la venta.*
 
 ### 📚 [Asistente de normativa técnica (RAG)](https://github.com/RigelChuliaO/RAG-normainst-zaragoza) · *en desarrollo*
 Proyecto de aprendizaje: un RAG (generación aumentada por recuperación) que construyo para entender sus
@@ -42,15 +42,16 @@ Lo hice primero en Python sin frameworks, para ver qué hace cada pieza, y el si
 LangChain y compararlo con las mismas métricas. Está **medido**: 42 preguntas de evaluación, resultados
 publicados y un análisis de dónde falla y por qué.
 
-🎬 **VídeoS explicativoS** (resumen generado con NotebookLM a partir de la documentación del proyecto):
+🎬 **Vídeos explicativos** (resúmenes generados con NotebookLM a partir de la documentación del proyecto):
 [1 · Anatomía de un RAG](https://youtu.be/34I0Dvcxy8s)
 
 `Python` · `sentence-transformers` · `Chroma` · `Ollama` · `pytest`
 
 ### ⏱️ [TiempoPorMates](https://github.com/RigelChuliaO/TiempoPorMates)
 *Proyecto fin de ciclo DAM - calificación: 9.*
-App Android para que niños y niñas practiquen operaciones matemáticas y ganen tiempo para otras actividades. Se adapta a
-cada niño: dispone un sistema de errores que permite a la aplicación preparar los ejercicios con probelmas que se adaptan acada uno. Genera problemas de comprensión con Gemini (API).
+App Android para que niños y niñas practiquen operaciones matemáticas y ganen tiempo para otras actividades.
+Se adapta a cada niño: registra sus errores y prepara los siguientes ejercicios con los números en los que más
+falla. Genera problemas de comprensión con la API de Gemini.
 
 `Kotlin` · `Jetpack Compose` · `MVVM` · `SQLite` · `API de Gemini`
 
@@ -84,6 +85,7 @@ Las separo por dónde las he usado, porque no es lo mismo:
 |---|---|
 | **En entorno profesional** | Python · SQL · BigQuery · Vertex AI · APIs de Azure OpenAI y Gemini · APIs REST · ETL/ELT · Looker Studio · Power BI · Power Platform · Git |
 | **En proyectos y formación** | PyTorch · Pandas · NumPy · scikit-learn · Gradio · sentence-transformers · Chroma · Ollama · Kotlin · Jetpack Compose · Unity · C# · AR Foundation · SQLite |
+| **Herramientas de IA** | Claude (asistente de programación) · Google Stitch (diseño visual) · integración de servidores MCP con Blender y AutoCAD |
 
 ---
 
