@@ -31,7 +31,7 @@ publicación propios.
 
 `Unity 6` · `C#` · `AR Foundation` · `ARCore` · `SQLite` · `Unity IAP` · `Firebase Crashlytics`
 
-*El código es privado porque la app está a la venta; lo enseño en una entrevista técnica.*
+*El código es privado porque la app está a la venta*
 
 ### 📚 [Asistente de normativa técnica (RAG)](https://github.com/RigelChuliaO/RAG-normainst-zaragoza) · *en desarrollo*
 Proyecto de aprendizaje: un RAG (generación aumentada por recuperación) que construyo para entender sus
@@ -42,15 +42,15 @@ Lo hice primero en Python sin frameworks, para ver qué hace cada pieza, y el si
 LangChain y compararlo con las mismas métricas. Está **medido**: 42 preguntas de evaluación, resultados
 publicados y un análisis de dónde falla y por qué.
 
-🎬 **Vídeo explicativo** (resumen generado con NotebookLM a partir de la documentación del proyecto):
+🎬 **VídeoS explicativoS** (resumen generado con NotebookLM a partir de la documentación del proyecto):
 [1 · Anatomía de un RAG](https://youtu.be/34I0Dvcxy8s)
 
 `Python` · `sentence-transformers` · `Chroma` · `Ollama` · `pytest`
 
 ### ⏱️ [TiempoPorMates](https://github.com/RigelChuliaO/TiempoPorMates)
 *Proyecto fin de ciclo DAM - calificación: 9.*
-App Android para que niños y niñas practiquen operaciones matemáticas y ganen tiempo de juego. Se adapta a
-cada niño: los números en los que más falla aparecen más a menudo. Genera problemas de comprensión con Gemini.
+App Android para que niños y niñas practiquen operaciones matemáticas y ganen tiempo para otras actividades. Se adapta a
+cada niño: dispone un sistema de errores que permite a la aplicación preparar los ejercicios con probelmas que se adaptan acada uno. Genera problemas de comprensión con Gemini (API).
 
 `Kotlin` · `Jetpack Compose` · `MVVM` · `SQLite` · `API de Gemini`
 
