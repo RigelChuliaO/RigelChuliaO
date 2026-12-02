@@ -4,7 +4,7 @@
 
 Ingeniero Técnico de Telecomunicación. Trece años dirigiendo proyectos y analizando procesos: diez en
 ingeniería de telecomunicaciones (Arca Ingenieros y Consultoría) y más de tres en Accenture, en inteligencia
-artificial aplicada con sistemas en producción: integración de BigQuery con modelos de
+artificial aplicada, con soluciones que el negocio usaba a diario: integración de BigQuery con modelos de
 lenguaje (Azure OpenAI y Gemini, a través de sus APIs), mantenimiento de un modelo de previsión en Vertex AI
 y cuadros de mando sobre los que se tomaban decisiones.
 
@@ -55,6 +55,17 @@ falla. Genera problemas de comprensión con la API de Gemini.
 
 `Kotlin` · `Jetpack Compose` · `MVVM` · `SQLite` · `API de Gemini`
 
+### ✈️ [ControlDeVuelo](https://github.com/RigelChuliaO/ControlDeVuelo) · *2016–2017, en uso hasta 2021*
+App Android y su API en PHP, desarrolladas en solitario para una escuela de vuelo, donde estuvieron en uso
+hasta que la escuela cerró en 2021. Cronometra el vuelo, detecta por GPS el aeródromo de salida y de llegada,
+envía el vuelo al servidor, guarda la ruta GPS y genera un informe en Excel. El acceso se controla con una
+licencia por DNI.
+
+En 2026 la he recuperado para publicarla, con Claude como asistente: compila con las herramientas actuales y
+se prueba completa contra un servidor con Docker que simula el original.
+
+`Java` · `Android SDK` · `SQLite` · `Google Maps SDK` · `PHP` · `MySQL` · `Docker`
+
 ### ✨ [Análisis astrométrico del catálogo HYG v4.2](https://github.com/RigelChuliaO/hyg-star-catalog-analysis)
 *Proyecto de máster (VIU) - calificación: sobresaliente.*
 Deriva temperatura, color, radio y distancia de más de cien mil estrellas a partir de relaciones físicas y
@@ -70,8 +81,6 @@ limitaciones que dice dónde deja de ser fiable el método.
   Proyecto de máster en equipo.
 - **Cálculo de cargas térmicas** (2025) — app en Kotlin que aplica el procedimiento del RITE para dimensionar
   la calefacción de una vivienda.
-- **Milla Aérea** — registro y certificación de horas de vuelo: app Android, API REST propia en PHP y MySQL,
-  con geovallado como control antifraude. Estuvo en uso en una escuela de vuelo hasta su cierre, hacia 2021.
 - **Herramientas de cálculo en ingeniería** — estabilidad de torres de telecomunicaciones y dimensionado de
   acometidas de baja tensión, en Excel, VBA y Python, utilizadas en proyectos entregados a cliente.
 
@@ -85,7 +94,7 @@ Las separo por dónde las he usado, porque no es lo mismo:
 |---|---|
 | **En entorno profesional** | Python · SQL · BigQuery · Vertex AI · APIs de Azure OpenAI y Gemini · APIs REST · ETL/ELT · Looker Studio · Power BI · Power Platform · Git |
 | **En proyectos y formación** | PyTorch · Pandas · NumPy · scikit-learn · Gradio · sentence-transformers · Chroma · Ollama · Kotlin · Jetpack Compose · Unity · C# · AR Foundation · SQLite |
-| **Herramientas de IA** | Claude (asistente de programación) · Google Stitch (diseño visual) · integración de servidores MCP con Blender y AutoCAD |
+| **Herramientas de IA** | Claude (asistente de programación) · Google Stitch (diseño visual) · trabajo con servidores MCP integrando Claude con Blender y AutoCAD |
 
 ---
 
@@ -106,14 +115,15 @@ Las separo por dónde las he usado, porque no es lo mismo:
 <summary><b>In English</b></summary>
 
 Technical telecommunications engineer based in Zaragoza, Spain. Thirteen years leading projects and analysing
-processes: ten in telecom engineering and over three at Accenture, on applied AI with systems in
-production — BigQuery integrated with language models (Azure OpenAI and Gemini, through their APIs), upkeep of
+processes: ten in telecom engineering and over three at Accenture, on applied AI with solutions the
+business used every day — BigQuery integrated with language models (Azure OpenAI and Gemini, through their APIs), upkeep of
 a forecasting model on Vertex AI, and the dashboards behind operational decisions.
 
 On my own I build tools for processes that come with regulations and someone who has to verify the result:
 **Trastero AR**, an Android AR app published on Google Play with a custom marker detector; a local assistant
 that answers questions on Spanish building regulations citing the exact article, with published evaluation
-metrics; and earlier, a flight-hours certification app with its own REST API.
+metrics; and, back in 2016–2017, a flight-logging Android app with its own PHP API, used by a flying school
+until it closed in 2021.
 
 MSc in Artificial Intelligence (VIU, 2026). Open to **AI Engineer**, **AI Delivery Lead** and **Data & AI
 Consultant** roles, remote or hybrid.
